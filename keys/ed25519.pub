@@ -1,0 +1,6 @@
+{
+ "algorithm": "Ed25519",
+ "public_key_hex": "fafc77f4f04ce14bb3fb390a8b91a73730c61a3c6535a503d9b80c82512e615b",
+ "protocol": "ENSL-EVIDENCE-v1",
+ "owner": "EnsignLog (EMERGE)"
+}

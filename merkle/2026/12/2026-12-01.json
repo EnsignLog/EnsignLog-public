@@ -1,0 +1,152 @@
+{
+ "protocol": "ENSL-EVIDENCE-v1",
+ "algorithm": "RFC6962-SHA256 (hoja 0x00, nodo 0x01)",
+ "day_utc": "2026-12-01",
+ "leaves": [
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-01/run=194101Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-01/run=194101Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-01/run=194101Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-01/run=194101Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-01/run=194101Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-01/run=194101Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-01/run=194101Z/GLEIF_LEI/batch_000.json",
+   "sha256": "8878716606b75c749e1337012637824dadf487d7b0025783c51e4b3cdc0f14fd"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-01/run=194101Z/GLEIF_LEI/batch_001.json",
+   "sha256": "9c2ab17a409c2764d12eeee33c3eecc940019886d62d9161ed0f7b1e38f58e70"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-01/run=194101Z/GLEIF_LEI/batch_002.json",
+   "sha256": "a4b54eca6090b209b3a13ac4ec69c9805e09b023d6740b4731ab9be0f64caadd"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-01/run=194101Z/GLEIF_LEI/batch_003.json",
+   "sha256": "cb5a9105cf30379ebca759416a8fddb8a614b8623bd62dec48bc35f521b1f0b0"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-01/run=194101Z/GLEIF_LEI/batch_004.json",
+   "sha256": "f80d4c7ea8eb270f9f1aaea90c168a744c96d7504b36bb5064665bc333f19249"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "cb021e25bafaab8643449bd1a4ffa288dfdce1eabfb186bf2d8e278c7f5a2ab0"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "d3082e85efb8a988eb16f269e103c2cddc260754634a7e93636355e9001fe096"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "7d5d4250762b2449b31c2cb7e0d5a9b1bd9838391f7e14f1f1635a7a9bbb11d1"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "f38a52f69fbabe6a94606653c43c51a3b58ddbcc932232ac696ef9ff83ed179a"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "c6a38221064d74e61da1cd7140b066d6f7c853425d1b766d951d6fe51bac4517"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261201094500_20261201100501.csv",
+   "sha256": "1ccb32b460e78c586325e6f8dc33c59e67f7a97736b951d70b22e8d125d5fb21"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "789c5b7ce7acb8f334189d16ddef4c9bfcd8d9137efffafc0b2c0d84cc5dc3d1"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-01/run=194101Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-01T194101Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-01/run=194101Z/manifest.json",
+   "sha256": "beebeb51477abe9e2caba2a47caca6079d02fe8bf1048d6ef3789f84cc860dae"
+  }
+ ],
+ "n_leaves": 23,
+ "root": "ee54cccdb99af81aa9e445b275b7a935170d70ea6ae24122281a184bd1121625",
+ "signed_message": "ENSIGNLOG-MERKLE-V1|2026-12-01|ee54cccdb99af81aa9e445b275b7a935170d70ea6ae24122281a184bd1121625",
+ "signature_ed25519": "5228b1beb27653bb076c2790f183ec2704c6bce7ba992fec1c0db02694ff65a7f07dde41efb8367d447dd198facc63f923a050612a22f66bf6c979477a97dd04",
+ "public_key_hex": "fafc77f4f04ce14bb3fb390a8b91a73730c61a3c6535a503d9b80c82512e615b",
+ "sealed_at": "2026-12-03T13:40:54Z",
+ "script": "ensignlog_evidencia.py@0.1.0"
+}
