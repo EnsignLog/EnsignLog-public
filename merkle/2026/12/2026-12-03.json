@@ -1,0 +1,2132 @@
+{
+ "protocol": "ENSL-EVIDENCE-v1",
+ "algorithm": "RFC6962-SHA256 (hoja 0x00, nodo 0x01)",
+ "day_utc": "2026-12-03",
+ "leaves": [
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=014101Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=014101Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=014101Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=014101Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=014101Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=014101Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=014101Z/GLEIF_LEI/batch_000.json",
+   "sha256": "65d161cb9b7284ee1b951584e8484ebc89a447aee11e2add7943fda504e0f281"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=014101Z/GLEIF_LEI/batch_001.json",
+   "sha256": "e3844435a51ebe08a8017b605d1075bbc122d01d2096d7c91ee67ab76434b976"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=014101Z/GLEIF_LEI/batch_002.json",
+   "sha256": "03b32639ee38d43a5d5e565b038994394a3c1e4260c65357dce4af50515217e4"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=014101Z/GLEIF_LEI/batch_003.json",
+   "sha256": "83df0dff37166b588526bd6d4ab90357f6e558c554b6ddf7faa697b9afd3c1f9"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=014101Z/GLEIF_LEI/batch_004.json",
+   "sha256": "0da5172bed11fc009f59bf87615d869b28aafab87f4c8f4b5e5ffe993b7ed61c"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "f26c1da8e88e2ec513e49c48f7f18507679d013e2afb825784e93c34323e0212"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "bb917927144f8ecfac66e706c841e105bb4cccb74a28666a5b51f9b9b0279b4e"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "fbb9cd5b89bd84a8cb32ff61ee217740cc9d81403ee511aded3320f9cf9eace3"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "cedef779551514af690521bbb8ced45382e51062458103063d582a45b30abfc6"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "bdf193e1b3664721f141264dd7438af6660137fb9503c39787874db89d7eb272"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261202094500_20261202100501.csv",
+   "sha256": "7985419fb7bb7fb73a80aea1d6e7830e579347f24c8485ade5e73aa320f213e7"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "833633bccb6d6f4dfa145d3c0f942ee79b3319ee525e02ad2148ad4acbe80012"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "42dc84590de4f857ac7221c730154aac87a5b54aa322f06ae03231c172a19235"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "a427ca825ba7573b3eb237cbbd40497e6b3a9b4f1b2b072234280de8ce48d99d"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=014101Z/NCA_SK_NBS_DB/nbs_subjekty.json",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T014101Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=014101Z/manifest.json",
+   "sha256": "89f920c8eee2aeae1a670ff70b4be5df9cd88db5be850dfcad40ef251db3c39f"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=073646Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=073646Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=073646Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=073646Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=073646Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=073646Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=073646Z/GLEIF_LEI/batch_000.json",
+   "sha256": "adcf9959cd40278934460fe300f4c20f3d174c227e4e8b23486daad35ab2824e"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=073646Z/GLEIF_LEI/batch_001.json",
+   "sha256": "4f6b395f91d0cb4e8e89e496b61494fe00fa511137b9fdde9432f2d336988eeb"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=073646Z/GLEIF_LEI/batch_002.json",
+   "sha256": "083ad3d78a12e68bcdc64d76915946395b4a0104a34dc7364a1db20f0ac7fc63"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=073646Z/GLEIF_LEI/batch_003.json",
+   "sha256": "4c3d6600b370b5197c71d9b92e57882adf601b5f4dc7c27bcde09bf5b7eb0075"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=073646Z/GLEIF_LEI/batch_004.json",
+   "sha256": "b1345d02d33d725df3aeeb681635e5289463182136438e6fe168b3f853d012a9"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "a12ace05baa824b9e35689dc8f380688566c230f5a6ccceb9d2feb86f080866d"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "afb4c3ae976613d95e0bd73732eaa9bab6c64a75530e1d16cdffa910d38cf2e9"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "ae396a6166ec7de0bfdf70af4b08ebdb54fae8cfb6338d6763d669412995c5db"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "1c2281fd42179e6a7ecd1322a26c1a7b9ac23472f7a7b8e0825cf0b366a2af2b"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "31ced80e310d27d654e3d39dc74b22f8fa2576dbf7cf954811ad18a83c51c294"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "8904a6e9bda8c33773b837fbd0efb5b1014549687b60143bf1b19dc1c2e5d58c"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261202094500_20261202100501.csv",
+   "sha256": "7985419fb7bb7fb73a80aea1d6e7830e579347f24c8485ade5e73aa320f213e7"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "940f1c821f22abf5f62f8cc339ea2656393dbd1b8070c09ba5ad46c95ca35702"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "d4f424f5a72f4d951f861bd0b3a44b83870b5544dd7a24474f6864066fd7255f"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "02d354696d75bd290a00a04d744685657680f0ef6af3bfb3e9c6354abf3b72bb"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "329b4d47bc0bd7932865b30b1af0aee5741cd35a8a4ed97ea545ac1e77b5f9c1"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=073646Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T073646Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=073646Z/manifest.json",
+   "sha256": "245dab239d94ceb0252199fbb70a617f0e0e484092cc771d1060825ad24f0446"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=074101Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=074101Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=074101Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=074101Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=074101Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=074101Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=074101Z/GLEIF_LEI/batch_000.json",
+   "sha256": "adcf9959cd40278934460fe300f4c20f3d174c227e4e8b23486daad35ab2824e"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=074101Z/GLEIF_LEI/batch_001.json",
+   "sha256": "4f6b395f91d0cb4e8e89e496b61494fe00fa511137b9fdde9432f2d336988eeb"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=074101Z/GLEIF_LEI/batch_002.json",
+   "sha256": "083ad3d78a12e68bcdc64d76915946395b4a0104a34dc7364a1db20f0ac7fc63"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=074101Z/GLEIF_LEI/batch_003.json",
+   "sha256": "4c3d6600b370b5197c71d9b92e57882adf601b5f4dc7c27bcde09bf5b7eb0075"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=074101Z/GLEIF_LEI/batch_004.json",
+   "sha256": "b1345d02d33d725df3aeeb681635e5289463182136438e6fe168b3f853d012a9"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "a12ace05baa824b9e35689dc8f380688566c230f5a6ccceb9d2feb86f080866d"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "b2e356a639e29174f71da1b79e9fddba805d8d16c9080d1e791d88b9b990657f"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "301ca2dad7848ecb785d71f2a629fe3ac9f0296b34e606984ff743dab7640689"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "ea0e20a8099d28d05e4c75e7e7a16fa544bc5ea44446d87f3beaf2b6a883c85f"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "602283ed454c9c2d903480eae7fff6c390f06813c569689403285d3a07fd300f"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "8904a6e9bda8c33773b837fbd0efb5b1014549687b60143bf1b19dc1c2e5d58c"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261202094500_20261202100501.csv",
+   "sha256": "7985419fb7bb7fb73a80aea1d6e7830e579347f24c8485ade5e73aa320f213e7"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "940f1c821f22abf5f62f8cc339ea2656393dbd1b8070c09ba5ad46c95ca35702"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "3906a7a726d3832823ff5239cdd74887cb47cdda3ab3e915c65ab89cb301e45d"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "33ad5c5e82727e32f783d64bb6240fd8db28223aa5043c4ce6351ba3c979be6a"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "329b4d47bc0bd7932865b30b1af0aee5741cd35a8a4ed97ea545ac1e77b5f9c1"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=074101Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T074101Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=074101Z/manifest.json",
+   "sha256": "cb80d16acba7339dbc030ff4512f3b925983143c2afb68071f2fc2a5e8121979"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=075328Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=075328Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=075328Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=075328Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=075328Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=075328Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=075328Z/GLEIF_LEI/batch_000.json",
+   "sha256": "adcf9959cd40278934460fe300f4c20f3d174c227e4e8b23486daad35ab2824e"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=075328Z/GLEIF_LEI/batch_001.json",
+   "sha256": "4f6b395f91d0cb4e8e89e496b61494fe00fa511137b9fdde9432f2d336988eeb"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=075328Z/GLEIF_LEI/batch_002.json",
+   "sha256": "083ad3d78a12e68bcdc64d76915946395b4a0104a34dc7364a1db20f0ac7fc63"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=075328Z/GLEIF_LEI/batch_003.json",
+   "sha256": "4c3d6600b370b5197c71d9b92e57882adf601b5f4dc7c27bcde09bf5b7eb0075"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=075328Z/GLEIF_LEI/batch_004.json",
+   "sha256": "b1345d02d33d725df3aeeb681635e5289463182136438e6fe168b3f853d012a9"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_BE_FSMA_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_BE_FSMA_CASP/fsma_casp.html",
+   "sha256": "70f660ac2aff4956db14740875474f6fb594c88c6ad48ab236a04198ebda71e0"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "a12ace05baa824b9e35689dc8f380688566c230f5a6ccceb9d2feb86f080866d"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "7fb46f7b938bea8748972684b81e8a9467499c0fcc702ee6e972231fa7049672"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "fd488765d4f6952f5315f51f4babbef50463d6c4361e39b240c419741bdcb224"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "704b1d95ae5aa02fbf059bf54876db401fbcbd1b9589b1912962c07d48ce20a4"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "1f037d6eabd034b0c9dc274588b5ae18deb53729ed3cb073bcf7666f42939263"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "8904a6e9bda8c33773b837fbd0efb5b1014549687b60143bf1b19dc1c2e5d58c"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_EE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_EE_FI_CASP/fi_ee_casp.html",
+   "sha256": "b252e1da1ac4bf1a9eb9ccad1cc724471d0e510a35138a396b3f03e0f6e70d60"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261202094500_20261202100501.csv",
+   "sha256": "7985419fb7bb7fb73a80aea1d6e7830e579347f24c8485ade5e73aa320f213e7"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "940f1c821f22abf5f62f8cc339ea2656393dbd1b8070c09ba5ad46c95ca35702"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "072d1b5ed5c439081e42dbe70c3e1dd06c8c7734e5d926136d7ad15ded50ca81"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "33ad5c5e82727e32f783d64bb6240fd8db28223aa5043c4ce6351ba3c979be6a"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "329b4d47bc0bd7932865b30b1af0aee5741cd35a8a4ed97ea545ac1e77b5f9c1"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_SE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_SE_FI_CASP/fi_se_casp.csv",
+   "sha256": "64cdb45b6c5ccec78797fa7c58726318b39344d6bca41ea3f29d61147aed4fa0"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_SE_FI_CASP_FOREIGN",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_SE_FI_CASP_FOREIGN/fi_se_casp_utlandska.csv",
+   "sha256": "8789c4ba8af54e3e45bc3b416b8d919de56987c7f4fba82d141463c4719e11ff"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=075328Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T075328Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=075328Z/manifest.json",
+   "sha256": "b936514e3c4534a7828a61f8be98e8d1ba7518c42766f35d1afd8fa3db46e1e9"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=081920Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=081920Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=081920Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=081920Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=081920Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=081920Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=081920Z/GLEIF_LEI/batch_000.json",
+   "sha256": "adcf9959cd40278934460fe300f4c20f3d174c227e4e8b23486daad35ab2824e"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=081920Z/GLEIF_LEI/batch_001.json",
+   "sha256": "4f6b395f91d0cb4e8e89e496b61494fe00fa511137b9fdde9432f2d336988eeb"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=081920Z/GLEIF_LEI/batch_002.json",
+   "sha256": "083ad3d78a12e68bcdc64d76915946395b4a0104a34dc7364a1db20f0ac7fc63"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=081920Z/GLEIF_LEI/batch_003.json",
+   "sha256": "4c3d6600b370b5197c71d9b92e57882adf601b5f4dc7c27bcde09bf5b7eb0075"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=081920Z/GLEIF_LEI/batch_004.json",
+   "sha256": "b1345d02d33d725df3aeeb681635e5289463182136438e6fe168b3f853d012a9"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_BE_FSMA_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_BE_FSMA_CASP/fsma_casp.html",
+   "sha256": "70f660ac2aff4956db14740875474f6fb594c88c6ad48ab236a04198ebda71e0"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "a12ace05baa824b9e35689dc8f380688566c230f5a6ccceb9d2feb86f080866d"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "40da7b1037db0c9ff16cc94e63c8232e136ee37d89a3a84f7f76ba1a02053dc6"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "111b1fd271af0b50cadce41b632af18a5cd16bd0e0161e51208f4278411e1d51"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "0d6b14cb0f6526f6c53d17fa80d179bbf580fadd01f0d2ffee9b7ad442c8b7ea"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "009fb464b9262f7db78e6a06f5b87b3f461bf569219b8418476a7826628178af"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "8904a6e9bda8c33773b837fbd0efb5b1014549687b60143bf1b19dc1c2e5d58c"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_EE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_EE_FI_CASP/fi_ee_casp.html",
+   "sha256": "1eb6beb8ae5ece95afe2484df6b78ba9b853399b3bdd42930952775b7ae8477e"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261202094500_20261202100501.csv",
+   "sha256": "7985419fb7bb7fb73a80aea1d6e7830e579347f24c8485ade5e73aa320f213e7"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "940f1c821f22abf5f62f8cc339ea2656393dbd1b8070c09ba5ad46c95ca35702"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "cd29e7b20ab60f65a085a8b8ec5083cac5f6b5f7a23267ab5406021db372e028"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "33ad5c5e82727e32f783d64bb6240fd8db28223aa5043c4ce6351ba3c979be6a"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "a430fbcaa5b52a1f056de52a011b5e633781f793422e0161b046437c701fc6d0"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_SE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_SE_FI_CASP/fi_se_casp.csv",
+   "sha256": "64cdb45b6c5ccec78797fa7c58726318b39344d6bca41ea3f29d61147aed4fa0"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_SE_FI_CASP_FOREIGN",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_SE_FI_CASP_FOREIGN/fi_se_casp_utlandska.csv",
+   "sha256": "cffcda7dca563f13e90f8f5490828579235fae880e39d7235e093e310f624ed6"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=081920Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T081920Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=081920Z/manifest.json",
+   "sha256": "23a6c42465bac82faea6a0d8de92ff1fc783d8eb959ade2eedd0cf26efd20af5"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=082504Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=082504Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=082504Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=082504Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=082504Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=082504Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=082504Z/GLEIF_LEI/batch_000.json",
+   "sha256": "adcf9959cd40278934460fe300f4c20f3d174c227e4e8b23486daad35ab2824e"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=082504Z/GLEIF_LEI/batch_001.json",
+   "sha256": "4f6b395f91d0cb4e8e89e496b61494fe00fa511137b9fdde9432f2d336988eeb"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=082504Z/GLEIF_LEI/batch_002.json",
+   "sha256": "083ad3d78a12e68bcdc64d76915946395b4a0104a34dc7364a1db20f0ac7fc63"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=082504Z/GLEIF_LEI/batch_003.json",
+   "sha256": "4c3d6600b370b5197c71d9b92e57882adf601b5f4dc7c27bcde09bf5b7eb0075"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=082504Z/GLEIF_LEI/batch_004.json",
+   "sha256": "b1345d02d33d725df3aeeb681635e5289463182136438e6fe168b3f853d012a9"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_BE_FSMA_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_BE_FSMA_CASP/fsma_casp.html",
+   "sha256": "70f660ac2aff4956db14740875474f6fb594c88c6ad48ab236a04198ebda71e0"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "a12ace05baa824b9e35689dc8f380688566c230f5a6ccceb9d2feb86f080866d"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "41fdcd7ebd268923fe47a2743c6d12e97d7cdf5a107b433d6b0e0bd8c6ea44d0"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "1fb524c16ebb4a392d5b855e1df3c1f11ee6f047ac972ae93b030447e3e2f13b"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "85f34d2de0e27fd3eb963076ab69c1bd0ae64c411532012458659d86397efd8c"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "442b5da34b66431266feaae234c9092c3bd64e29969c707db4132898d0d33181"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "8904a6e9bda8c33773b837fbd0efb5b1014549687b60143bf1b19dc1c2e5d58c"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_EE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_EE_FI_CASP/fi_ee_casp.html",
+   "sha256": "f609d1f4aecf14467759e92cfad32b3fc11a64d63d1993233dda3ca3566a8e4c"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261202094500_20261202100501.csv",
+   "sha256": "7985419fb7bb7fb73a80aea1d6e7830e579347f24c8485ade5e73aa320f213e7"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "940f1c821f22abf5f62f8cc339ea2656393dbd1b8070c09ba5ad46c95ca35702"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "48964fdb7162e2ac6bec028f3763c0f92604c426072d7b9f5340f0fdd2a0d18f"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_HU_MNB_282171",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_HU_MNB_282171/mnb_282171.html",
+   "sha256": "0deb8559bccf3ed7cf8e834c661e8ea7cfebd0363875cd4e47bccbababdbf127"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_IS_CBI_CASP_PDF",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_IS_CBI_CASP_PDF/sedlabanki_casp_thjonustur.pdf",
+   "sha256": "af23972e5da946b754e205a9464a95ae0dcb045c6fbef45706ff370ca79baea7"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_IS_CBI_ENTITIES",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_IS_CBI_ENTITIES/sedlabanki_eftirlitsskyldir.html",
+   "sha256": "8ea932f1db284d665c5cfda5d8659067073027d84483812459b781a87936892c"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "33ad5c5e82727e32f783d64bb6240fd8db28223aa5043c4ce6351ba3c979be6a"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "a430fbcaa5b52a1f056de52a011b5e633781f793422e0161b046437c701fc6d0"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_SE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_SE_FI_CASP/fi_se_casp.csv",
+   "sha256": "64cdb45b6c5ccec78797fa7c58726318b39344d6bca41ea3f29d61147aed4fa0"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_SE_FI_CASP_FOREIGN",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_SE_FI_CASP_FOREIGN/fi_se_casp_utlandska.csv",
+   "sha256": "cffcda7dca563f13e90f8f5490828579235fae880e39d7235e093e310f624ed6"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=082504Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T082504Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=082504Z/manifest.json",
+   "sha256": "9d10785a7f065e7d949c08f2f055dc8a07994d0666c437490aa1dd7df2a529e8"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=084602Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=084602Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=084602Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=084602Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=084602Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=084602Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=084602Z/GLEIF_LEI/batch_000.json",
+   "sha256": "adcf9959cd40278934460fe300f4c20f3d174c227e4e8b23486daad35ab2824e"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=084602Z/GLEIF_LEI/batch_001.json",
+   "sha256": "4f6b395f91d0cb4e8e89e496b61494fe00fa511137b9fdde9432f2d336988eeb"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=084602Z/GLEIF_LEI/batch_002.json",
+   "sha256": "083ad3d78a12e68bcdc64d76915946395b4a0104a34dc7364a1db20f0ac7fc63"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=084602Z/GLEIF_LEI/batch_003.json",
+   "sha256": "4c3d6600b370b5197c71d9b92e57882adf601b5f4dc7c27bcde09bf5b7eb0075"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=084602Z/GLEIF_LEI/batch_004.json",
+   "sha256": "b1345d02d33d725df3aeeb681635e5289463182136438e6fe168b3f853d012a9"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_BE_FSMA_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_BE_FSMA_CASP/fsma_casp.html",
+   "sha256": "70f660ac2aff4956db14740875474f6fb594c88c6ad48ab236a04198ebda71e0"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "a12ace05baa824b9e35689dc8f380688566c230f5a6ccceb9d2feb86f080866d"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "cdc9c2072aca1f73977054de9e4a601dc0cd53a1a5eff10f97e8302f6bea8612"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "01ef4d71347381568db0df92edc91aead2a35a94903aa56c6317280eae16fd0e"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "4f3b27d8497fe1b66ddae006abe5575b3c437c02b46547224ce5daeeca11b83e"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "dfa7bf034a942ee4e39ded122b2a0814d0e36c69eb3b34ff9a21f443ef8508a2"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "8904a6e9bda8c33773b837fbd0efb5b1014549687b60143bf1b19dc1c2e5d58c"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_EE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_EE_FI_CASP/fi_ee_casp.html",
+   "sha256": "4fc613d8263bb7015972bb55365d129adaa39c78f1ff564a33c888eb24d01413"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261202094500_20261202100501.csv",
+   "sha256": "7985419fb7bb7fb73a80aea1d6e7830e579347f24c8485ade5e73aa320f213e7"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "940f1c821f22abf5f62f8cc339ea2656393dbd1b8070c09ba5ad46c95ca35702"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "3f295b9338afdb727685dd2c3a3705c3d497141c9ac77b886d1fa091234d7d48"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_HU_MNB_282171",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_HU_MNB_282171/mnb_282171.html",
+   "sha256": "d4e0a861dda20d75a62e8ae287a387b05b36499c9db8e41b9cb11c9d03000ba8"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_IS_CBI_CASP_PDF",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_IS_CBI_CASP_PDF/sedlabanki_casp_thjonustur.pdf",
+   "sha256": "af23972e5da946b754e205a9464a95ae0dcb045c6fbef45706ff370ca79baea7"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "187000c132adda20733e8144702fb1edc1eab732ffa8857e94ba863d04af99ff"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "a430fbcaa5b52a1f056de52a011b5e633781f793422e0161b046437c701fc6d0"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_SE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_SE_FI_CASP/fi_se_casp.csv",
+   "sha256": "64cdb45b6c5ccec78797fa7c58726318b39344d6bca41ea3f29d61147aed4fa0"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_SE_FI_CASP_FOREIGN",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_SE_FI_CASP_FOREIGN/fi_se_casp_utlandska.csv",
+   "sha256": "cffcda7dca563f13e90f8f5490828579235fae880e39d7235e093e310f624ed6"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=084602Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T084602Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=084602Z/manifest.json",
+   "sha256": "396813e6d8c394febbc2734b939ef0acf09064502e79a6b582e033f679959d9d"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=134101Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=134101Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "88052092bd237a7675ca5ddec2ae794894ccba1dd944a9fd99e040abbb8dc60c"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=134101Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=134101Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=134101Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=134101Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "d7e962f99f8ce110d85332f6a4422dc9dbb7da3c61f31900064728eb6c1bfc64"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=134101Z/GLEIF_LEI/batch_000.json",
+   "sha256": "f775576c9cc004b95a5d92ca10219266dbe2bf6b3f258ed7214fae728ee41bda"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=134101Z/GLEIF_LEI/batch_001.json",
+   "sha256": "928d8a7f109bca1e9dd96b9a0f4de61647a79771a6eed90447c20a32aadf115f"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=134101Z/GLEIF_LEI/batch_002.json",
+   "sha256": "a40923e9b1d95d53b3115aa5239645f7acc01fabfed1a488101691b9b5bedfb0"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=134101Z/GLEIF_LEI/batch_003.json",
+   "sha256": "86773ded55eb25c2966e4b9983e609f48ab0b734dc14928c42d0a7aa5b90feb4"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=134101Z/GLEIF_LEI/batch_004.json",
+   "sha256": "98c0afde9ad270b34ea0c55b1b1ebbe19997e26eaea6fb23d69d2cf5e6d06976"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_BE_FSMA_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_BE_FSMA_CASP/fsma_casp.html",
+   "sha256": "6c4c8ccae9568387ff86e9b9d1139c9fc76a32111e8e243dd1b2b7c174b0deef"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "300a605c1264ed216a91e2c6cb4f7b550cc282b76d084971c84a70327ebd4192"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "a741be63495813cc299868dbfbe13f8ca04a5febafcc9b76781ce3d4ab15e983"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "f402198d0268dd7f523016f04bf4a7b43120ea6ee94481d8a807ca886f9a85e9"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "069d76ebcc35b3b1d7eadf7891c616f81b462b7b5db6e83694b5176d8590a5c5"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "cadcfc9ebea97638ca6830efb1bfa01501a43d44e4deb477d2ba18484d249c25"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "8904a6e9bda8c33773b837fbd0efb5b1014549687b60143bf1b19dc1c2e5d58c"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_EE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_EE_FI_CASP/fi_ee_casp.html",
+   "sha256": "7df5d789758d53a6357d15b5cd9b6b747ed845ac66da17ef40955d770e377898"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261203094500_20261203100500.csv",
+   "sha256": "963fc3f97d61e8cb48fb00b3c114acf6e5eae806af9601cf21613953a90d378b"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "b40eb2426d78a2579809b45d628ef3fcda441608c4b8a5369797d08f1a633274"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "31f5ccd6d33e11ad14b17ec75712cdda5dcb794ddf4c3407cebf6ffc8c321da1"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_HU_MNB_282171",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_HU_MNB_282171/mnb_282171.html",
+   "sha256": "468681d7e88c34f633d24995d2c7cd394a3af87203b0a6f469ffa983517d9da4"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_IS_CBI_CASP_PDF",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_IS_CBI_CASP_PDF/sedlabanki_casp_thjonustur.pdf",
+   "sha256": "af23972e5da946b754e205a9464a95ae0dcb045c6fbef45706ff370ca79baea7"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "6b609428a24bd1559df0c199c45ed28929c02b9c5e9184a9a1a9b71a2a4010fd"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "77fcf2be769e38ee7c78b0242c633394f8b7ee3ced44da0900dd9ab6309b5868"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "ba993f20317796a175d9a5756654428c76544debd4a853ca4ba87bbf913e9509"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_SE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_SE_FI_CASP/fi_se_casp.csv",
+   "sha256": "64cdb45b6c5ccec78797fa7c58726318b39344d6bca41ea3f29d61147aed4fa0"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_SE_FI_CASP_FOREIGN",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_SE_FI_CASP_FOREIGN/fi_se_casp_utlandska.csv",
+   "sha256": "6adaa14e6b4f8d8742455aa2b5ecc6d8a2be7543afdd6a52e97c8e243e13b7f4"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=134101Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T134101Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=134101Z/manifest.json",
+   "sha256": "f240e50af5fb525e8d60891afe45b71d6749d0ba7741659647e4d3f6dc0c4f54"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "ESMA_ARTZZ",
+   "path": "raw/date=2026-12-03/run=194102Z/ESMA_ARTZZ/ARTZZ.csv",
+   "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "ESMA_CASPS",
+   "path": "raw/date=2026-12-03/run=194102Z/ESMA_CASPS/CASPS.csv",
+   "sha256": "8f98ee780134fb2f632fff2c4f9f7d8a7825c53e07e39f8e381718f6cb1218fd"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "ESMA_EMTWP",
+   "path": "raw/date=2026-12-03/run=194102Z/ESMA_EMTWP/EMTWP.csv",
+   "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "ESMA_FIELDS",
+   "path": "raw/date=2026-12-03/run=194102Z/ESMA_FIELDS/Description_of_the_fields_in_the_interim_MiCA_register.csv",
+   "sha256": "2e0b84450f01bda55dc2da6dd842094fb413e74694a655b94a3d7f79faf504b1"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "ESMA_NCASP",
+   "path": "raw/date=2026-12-03/run=194102Z/ESMA_NCASP/NCASP.csv",
+   "sha256": "cd65677143f0c8d8d690bd86abf1a07660c5876b65bb21c5858e5b2bcf31b585"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "ESMA_OTHER",
+   "path": "raw/date=2026-12-03/run=194102Z/ESMA_OTHER/OTHER.csv",
+   "sha256": "762de9630931c3446bd3221094ba631cd0a1ae90202b79676a08d214b2fec9ba"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=194102Z/GLEIF_LEI/batch_000.json",
+   "sha256": "a7a1ad67a9e37c3962b61be3b766ba08467503ba529bf41371eac58714ef728d"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=194102Z/GLEIF_LEI/batch_001.json",
+   "sha256": "39b04b9bf9d9518f251f014d2e12ca9f31f7f603e1ebbdc9003acaf00c86fb3a"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=194102Z/GLEIF_LEI/batch_002.json",
+   "sha256": "42d8cb479b09b595ea5bf1177a054b350d086f9e72ffa8cd87c019d52c324c20"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=194102Z/GLEIF_LEI/batch_003.json",
+   "sha256": "2896c768daeb5a65a497f57316e58a06594a4900a7f336dd95cdf98e063bbbae"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "GLEIF_LEI",
+   "path": "raw/date=2026-12-03/run=194102Z/GLEIF_LEI/batch_004.json",
+   "sha256": "86aaf834bd9f3a97afd89afb67db7c3408486a505d627c39050a59376d7488b0"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_BE_FSMA_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_BE_FSMA_CASP/fsma_casp.html",
+   "sha256": "63f261fdecb8cf404886b98c38c922873232d8fb2543ba2cc436b513e1daf479"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_BG_FSC_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_BG_FSC_CASP/fsc_casp.html",
+   "sha256": "7012a812e719161f4a3171b7cb9a2bb247f208bc906f94d523ac69c2fd99efb5"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_CY_CYSEC_ART60",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_CY_CYSEC_ART60/cysec_art60.html",
+   "sha256": "a4659cd04aab221ccd697b14e536c49e160ba4e0559473b5d9e5b55a5e604889"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_CY_CYSEC_ART63",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_CY_CYSEC_ART63/cysec_art63.html",
+   "sha256": "86c543f6415753c694dbbb3a7fa7f1f711c10069927374a92156de381581543b"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_CY_CYSEC_CROSSBORDER",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_CY_CYSEC_CROSSBORDER/cysec_crossborder.html",
+   "sha256": "a3b1214a66afc90da97633047e7091d132d2b22f0490d6f2540abb2d1311b1ae"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_CY_CYSEC_FORMER",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_CY_CYSEC_FORMER/cysec_former.html",
+   "sha256": "a3aa11a258cdab4b51c37ed56d22058bdf1daf8e62faedda3917c909688ce6b9"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_DE_BAFIN",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_DE_BAFIN/bafin_kryptowerte_dienstleister.csv",
+   "sha256": "850c4c4ed06965108acb19fabe697447e8a3d2e0f9e1ac424eb44ce3e1910d35"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_DK_FT_VUT",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_DK_FT_VUT/dk_ft_casp.json",
+   "sha256": "3b2c08866c4eded40924e35ee192119da71b3c104ffaca9f8acb50c5fe97c512"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_EE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_EE_FI_CASP/fi_ee_casp.html",
+   "sha256": "adf90c6d5c752992272fdb86510e1fc6679bfc336deccc3b8f4d45201bac1547"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_ES_CNMV_HTML",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_ES_CNMV_HTML/Proveedores-Servicios-Criptoactivos.html",
+   "sha256": "a7a7b47a9971c4e35de8d16fba2d6860c2a132354aa350e6e01f144f774f4bec"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_ES_CNMV_PDF",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_ES_CNMV_PDF/Listado_ProveedoresCriptoactivos.pdf",
+   "sha256": "338ed3385cfde6103dc2eac4bea79914afaead01363082c2def263bcf2e5a29d"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_FI_FINFSA",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_FI_FINFSA/finfsa_entities.json",
+   "sha256": "2326c686d3d86dcb27f55ee1db9b6d208f116adf8090a40cc646f891f3b8990d"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_FR_AMF_PSCA/00_export_od_listepsca_20261203094500_20261203100500.csv",
+   "sha256": "963fc3f97d61e8cb48fb00b3c114acf6e5eae806af9601cf21613953a90d378b"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_FR_AMF_PSCA",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_FR_AMF_PSCA/dataset_api.json",
+   "sha256": "b40eb2426d78a2579809b45d628ef3fcda441608c4b8a5369797d08f1a633274"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_HR_HANFA_EU",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_HR_HANFA_EU/hanfa_eu.html",
+   "sha256": "ebb668ea28d9a90acf7cdfde1f67f27c5fced4d9249d0963674341ecdd376fda"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_HR_HANFA_XML",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_HR_HANFA_XML/hanfa_casp.xml",
+   "sha256": "f66ffde4443e1037ea0d550ae32fbc29cf48380df41d6d4d29dd1b33341c07a4"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_HU_MNB_282171",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_HU_MNB_282171/mnb_282171.html",
+   "sha256": "d01b6382a63df1a8061171b4b23dcefe30ab4c493fbb29aca54b2b9e3850b06d"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_IS_CBI_CASP_PDF",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_IS_CBI_CASP_PDF/sedlabanki_casp_thjonustur.pdf",
+   "sha256": "af23972e5da946b754e205a9464a95ae0dcb045c6fbef45706ff370ca79baea7"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_LU_CSSF_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_LU_CSSF_CASP/cssf_casp.json",
+   "sha256": "55d575c13985db2a8f00cfc6d84c090f88ddcdce5890bed304684e7cf4dcc445"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_LV_LB_P1",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_LV_LB_P1/lv_crypto_p1.html",
+   "sha256": "6e33d87392b1156f638950fb23b3c4033e9ff81cf765939f58e5650aab24f35a"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_LV_LB_P2",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_LV_LB_P2/lv_crypto_p2.html",
+   "sha256": "eccfcd657a478a89c56bd96ee065b0f721d50e6cd1153202efb16db90048f302"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_NL_AFM",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_NL_AFM/register-cryptopartijen.xlsx",
+   "sha256": "b1085deac5a1ad64a0e7c25a1f9d7d2c53967c78eaa081163a34f205983188ee"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_NO_FT_CASP/no_casp_p1.json",
+   "sha256": "ff8f62f00221fc602256756c0f51ef208f96fcc05f53abac43b93c306d9a6660"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_NO_FT_CASP/no_casp_p2.json",
+   "sha256": "8200fec932acbb47c369865a5f83bd406142298b6c8cd06995efd0ca78c5eb34"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_NO_FT_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_NO_FT_CASP/no_casp_p3.json",
+   "sha256": "ab6336cb41819bdabc40cf9524fac2fc0892fd1920bfea12586870ec2556b1d5"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_SE_FI_CASP",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_SE_FI_CASP/fi_se_casp.csv",
+   "sha256": "64cdb45b6c5ccec78797fa7c58726318b39344d6bca41ea3f29d61147aed4fa0"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_SE_FI_CASP_FOREIGN",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_SE_FI_CASP_FOREIGN/fi_se_casp_utlandska.csv",
+   "sha256": "061fa2b420c5c2e0b30cd528c87b5e8f7000c0ff54ecd6fc3df53fb9870a8df1"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "NCA_SK_NBS_DB",
+   "path": "raw/date=2026-12-03/run=194102Z/NCA_SK_NBS_DB/nbs_subjekty.zip",
+   "sha256": "f73f6c91e407aa05c2b1dbbb8830c0772324d5947370e89f46a89ebb685222c1"
+  },
+  {
+   "run_id": "2026-12-03T194102Z",
+   "source_id": "_manifest",
+   "path": "raw/date=2026-12-03/run=194102Z/manifest.json",
+   "sha256": "0b6f79f81b195d5b7469aa128cd12796067b7b7b1c4b335d4af845cf3e900d1c"
+  },
+  {
+   "run_id": "manual:AT:2026-12-03T113236Z",
+   "source_id": "MANUAL_AT",
+   "path": "manual/AT/2026-12-03T113236Z/fma_casp_2026-12-03.csv",
+   "sha256": "ab34893735b2b9f2d93435a4bbfbc85641ae73cedeaf403fd240bef029621cfa"
+  },
+  {
+   "run_id": "manual:AT:2026-12-03T113236Z",
+   "source_id": "_manual_manifest",
+   "path": "manual/AT/2026-12-03T113236Z/manifest.json",
+   "sha256": "460059ae95219b52e175344a8f1d79d03e3b75a2061fa51a9da352c2592be995"
+  },
+  {
+   "run_id": "manual:CZ:2026-12-03T124317Z",
+   "source_id": "MANUAL_CZ",
+   "path": "manual/CZ/2026-12-03T124317Z/cnb_casp_art60_2026-12-03.xls",
+   "sha256": "246f8719c6aabc9bf2bc7b89bc1c69d226e208764dc6ee857cbe5b4e023624c5"
+  },
+  {
+   "run_id": "manual:CZ:2026-12-03T124317Z",
+   "source_id": "MANUAL_CZ",
+   "path": "manual/CZ/2026-12-03T124317Z/cnb_casp_art62_2026-12-03.xls",
+   "sha256": "3a2d3141d78f38a573b5f761cbd6697a9a7edd51cf1eb3744cf8a5ed275f0366"
+  },
+  {
+   "run_id": "manual:CZ:2026-12-03T124317Z",
+   "source_id": "_manual_manifest",
+   "path": "manual/CZ/2026-12-03T124317Z/manifest.json",
+   "sha256": "a9566e0a16b450936109bc8aae3717d36a79cfc8adac1c8e2e7ce85b845401ee"
+  },
+  {
+   "run_id": "manual:GR:2026-12-03T124317Z",
+   "source_id": "MANUAL_GR",
+   "path": "manual/GR/2026-12-03T124317Z/hcmc_casp_2026-12-03.pdf",
+   "sha256": "34322063ea9464cd8fbe94fb4ed2fb419ca922a27a2442d027e7e09d1d1ff449"
+  },
+  {
+   "run_id": "manual:GR:2026-12-03T124317Z",
+   "source_id": "_manual_manifest",
+   "path": "manual/GR/2026-12-03T124317Z/manifest.json",
+   "sha256": "da56dce492aa800f3927cbec21bf4b35670dbbe3642181bdd3c59e004b21eb88"
+  },
+  {
+   "run_id": "manual:LT:2026-12-03T124317Z",
+   "source_id": "MANUAL_LT",
+   "path": "manual/LT/2026-12-03T124317Z/lb_casp_2026-12-03.pdf",
+   "sha256": "f3e7cc568fb54f7453e33206dd8038861cf00e5ea539ea0e49b2155fa7ba3d87"
+  },
+  {
+   "run_id": "manual:LT:2026-12-03T124317Z",
+   "source_id": "_manual_manifest",
+   "path": "manual/LT/2026-12-03T124317Z/manifest.json",
+   "sha256": "ac9ae849a18c36daf9dd90ab9ff9bf70ccbb7cae198d5b90d0144186a6a42777"
+  },
+  {
+   "run_id": "manual:MT:2026-12-03T113236Z",
+   "source_id": "_manual_manifest",
+   "path": "manual/MT/2026-12-03T113236Z/manifest.json",
+   "sha256": "3a67e94954672ea9ab3ada3d44b781096baff9ac55e945f3c13f3e35d61c936d"
+  },
+  {
+   "run_id": "manual:MT:2026-12-03T113236Z",
+   "source_id": "MANUAL_MT",
+   "path": "manual/MT/2026-12-03T113236Z/mfsa_casp_2026-12-03.pdf",
+   "sha256": "d394e1bb81b2aa66f676ca7afd09ee2aa887e5d472772ff5810bb8420744caf3"
+  },
+  {
+   "run_id": "manual:MT:2026-12-03T113236Z",
+   "source_id": "MANUAL_MT",
+   "path": "manual/MT/2026-12-03T113236Z/mfsa_notified_aif-manager_2026-12-03.pdf",
+   "sha256": "65388457163bf18ebfdf27577ea48b36a8e58928279a0e2d3b32fd1b715b93eb"
+  },
+  {
+   "run_id": "manual:MT:2026-12-03T113236Z",
+   "source_id": "MANUAL_MT",
+   "path": "manual/MT/2026-12-03T113236Z/mfsa_notified_csd_2026-12-03.pdf",
+   "sha256": "f1fdde2110418aa7d0ac128b62b3feebe76fbe0745efee980e847d7758644880"
+  },
+  {
+   "run_id": "manual:MT:2026-12-03T113236Z",
+   "source_id": "MANUAL_MT",
+   "path": "manual/MT/2026-12-03T113236Z/mfsa_notified_investment-firm_2026-12-03.pdf",
+   "sha256": "e0115cb2c5ad654b86e00ade3b64e395fe17513118db9889515b564ef5cd6e79"
+  },
+  {
+   "run_id": "manual:MT:2026-12-03T113236Z",
+   "source_id": "MANUAL_MT",
+   "path": "manual/MT/2026-12-03T113236Z/mfsa_notified_trading-venue_2026-12-03.pdf",
+   "sha256": "7590a6d50bec46af77d7c1c51265c50fde66d35c775443a778c4dedc059ed65c"
+  },
+  {
+   "run_id": "manual:MT:2026-12-03T113236Z",
+   "source_id": "MANUAL_MT",
+   "path": "manual/MT/2026-12-03T113236Z/mfsa_notified_ucits-manager_2026-12-03.pdf",
+   "sha256": "8a7d5a99f1c58f574e57442f5aeb6f9fb7c67a2415a2f38c82bc0308487602a0"
+  },
+  {
+   "run_id": "manual:PT:2026-12-03T124317Z",
+   "source_id": "_manual_manifest",
+   "path": "manual/PT/2026-12-03T124317Z/manifest.json",
+   "sha256": "a9c809ef74767808f0c36e374e783407713bf277c62e58a753b6e2192854c1db"
+  },
+  {
+   "run_id": "manual:PT:2026-12-03T124317Z",
+   "source_id": "MANUAL_PT",
+   "path": "manual/PT/2026-12-03T124317Z/pt_casp_2026-12-03.pdf",
+   "sha256": "5e4ff2b14ea6a199cf6730020c4b0ad321a5f060bbc51e354e58aaa56bc55525"
+  },
+  {
+   "run_id": "manual:PT:2026-12-03T124317Z",
+   "source_id": "MANUAL_PT",
+   "path": "manual/PT/2026-12-03T124317Z/pt_pasaportes_entrantes_2026-12-03.xlsx",
+   "sha256": "f236c4fd796c226723be314839fcbf31ba3ad2ffaa6ef6575d9544d46c4c360f"
+  }
+ ],
+ "n_leaves": 353,
+ "root": "a68b26ae8dcbaff9128ba4d8ba84907fc648a3d93a7ad680672c590cf053e1ce",
+ "signed_message": "ENSIGNLOG-MERKLE-V1|2026-12-03|a68b26ae8dcbaff9128ba4d8ba84907fc648a3d93a7ad680672c590cf053e1ce",
+ "signature_ed25519": "96ece501c36bf024c6aa5782d7560c6fe6a89c2f6e5dd00b61faecbd13e814319b42f26872de19903b38ee02f36d76d3be785c5041aa4d9013d19c281ecd500d",
+ "public_key_hex": "fafc77f4f04ce14bb3fb390a8b91a73730c61a3c6535a503d9b80c82512e615b",
+ "sealed_at": "2026-12-04T01:45:38Z",
+ "script": "ensignlog_evidencia.py@0.5.0"
+}

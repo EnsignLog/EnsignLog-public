@@ -55,3 +55,8 @@ The seal files and documentation in this repository are dedicated to the public 
 ## About
 
 EnsignLog is a product of EMERGE.
+
+## Contact
+
+- Website: https://ensignlog.com
+- Email: info@ensignlog.com
