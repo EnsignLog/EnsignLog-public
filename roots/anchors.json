@@ -1,0 +1,52 @@
+{
+ "2026-11-30": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 978638
+ },
+ "2026-12-01": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 978647
+ },
+ "2026-12-02": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 978651
+ },
+ "2026-12-03": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 978691
+ },
+ "2026-12-04": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 978825
+ },
+ "2026-12-05": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 978961
+ },
+ "2026-12-06": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 979098
+ },
+ "2026-12-07": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 979227
+ },
+ "2026-12-08": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 979360
+ },
+ "2026-12-09": {
+  "sealed": true,
+  "bitcoin_anchored": true,
+  "bitcoin_block": 979503
+ }
+}
