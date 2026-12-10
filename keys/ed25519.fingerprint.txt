@@ -1,0 +1,5 @@
+EnsignLog signer key (Ed25519)
+public_key_hex: fafc77f4f04ce14bb3fb390a8b91a73730c61a3c6535a503d9b80c82512e615b
+fingerprint_sha256: b46f49484147bfa144ba3ef0dd6e9222ec47930cc003ba5de531a70be5ae44ea
+The fingerprint is the SHA-256 of the 32 bytes of the public key.
+verify.py prints the same value as 'Signer key fingerprint'; both must match.
