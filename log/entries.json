@@ -1,0 +1,107 @@
+[
+ {
+  "index": 0,
+  "day": "2026-11-30",
+  "root": "86d8f3628cd4eecde97cb3f498fc0662c5ca9bf0efa9decc77d7cfeb7a0994b5",
+  "n_leaves": 58,
+  "leaf_hash": "d26456ba3ccc670e2486767c1ed3ba8d27c497af3964abc5935f53d87753d5d9"
+ },
+ {
+  "index": 1,
+  "day": "2026-12-01",
+  "root": "ee54cccdb99af81aa9e445b275b7a935170d70ea6ae24122281a184bd1121625",
+  "n_leaves": 23,
+  "leaf_hash": "487c50a3cc5b81f7c21c696019dc310c9f9ca484dd998c87f0233c718cc48640"
+ },
+ {
+  "index": 2,
+  "day": "2026-12-02",
+  "root": "995913cc4c481c9653421bf344bdd393812f39793e3c0c7884a43e47e4c14db0",
+  "n_leaves": 97,
+  "leaf_hash": "2d2ea52c4e56bb739b7089236edaf9fcdadd1ef2ddbef7c8337225a03772bf2a"
+ },
+ {
+  "index": 3,
+  "day": "2026-12-03",
+  "root": "a68b26ae8dcbaff9128ba4d8ba84907fc648a3d93a7ad680672c590cf053e1ce",
+  "n_leaves": 353,
+  "leaf_hash": "1a850cd7e1b8c73dbbacfbf464c1bb547e0cf97003dfe074241b7db2e3e84d21"
+ },
+ {
+  "index": 4,
+  "day": "2026-12-04",
+  "root": "04a9c3053f71da7a2cab1cd06b360a5cabb275fede2897390ec989a964757367",
+  "n_leaves": 160,
+  "leaf_hash": "95f94460452a26770d6cd4a56bb4b598c284d8a89327fd41abd3d47ad99d1edf"
+ },
+ {
+  "index": 5,
+  "day": "2026-12-05",
+  "root": "9ac5056ff67a0035968fcfa62bb57f97a14ebbcf3b2b811d57fa93c1ad280dcd",
+  "n_leaves": 160,
+  "leaf_hash": "5d85457dadbe86420b56787785e2e3cacbad944658c492d20fc241199489cbd3"
+ },
+ {
+  "index": 6,
+  "day": "2026-12-06",
+  "root": "b57648073c379c31cf68d41ed496fca00bfb531fb6d2f894304ba728bae22894",
+  "n_leaves": 160,
+  "leaf_hash": "82b3ac0c331a545cc6bea0642d5ce576ad5aac886cdf94cf3bd900545a2b803d"
+ },
+ {
+  "index": 7,
+  "day": "2026-12-07",
+  "root": "226daa737a5f3b94a13adc24e17e61442e304645e274a16294979c2794daa464",
+  "n_leaves": 322,
+  "leaf_hash": "d72c22e2f90f0920d2d885912b7f9291e84e39b6560d06ecf724aaaf2ec32b22"
+ },
+ {
+  "index": 8,
+  "day": "2026-12-08",
+  "root": "a416ade14707c8cdfecdf5440ccb85b7d4e63898230d06747ad9439d6afde15e",
+  "n_leaves": 282,
+  "leaf_hash": "2107ce97930e406ec9c69529125b3fbcd8756999f69d7afd892e0f4e2f9c6073"
+ },
+ {
+  "index": 9,
+  "day": "2026-12-09",
+  "root": "646e1d198f12325e49d37b9c3f9d029cb44bf2e0e675e1181c854e51e8cd0230",
+  "n_leaves": 188,
+  "leaf_hash": "82a21d90205d4b34613b09cb777fcf9921b4e092e332c1c9f0130e0bc7fb0cc6"
+ },
+ {
+  "index": 10,
+  "day": "2026-12-10",
+  "root": "eca2ddb33495255b2aaf561e5c3faea012f7c796132e53e77d40af975bb96b5a",
+  "n_leaves": 208,
+  "leaf_hash": "1de8ac1401c0302824d000cf2572cda77c530cd769dc6377404c9c082ffc6df6"
+ },
+ {
+  "index": 11,
+  "day": "2026-12-11",
+  "root": "1810eaafbf30011c1886334f3819d11b69cebb128449acd0d74820a038e2593f",
+  "n_leaves": 196,
+  "leaf_hash": "65f2b6727a033972ec924cef356957380b8685a447c6a16e48e775cdc9137086"
+ },
+ {
+  "index": 12,
+  "day": "2026-12-12",
+  "root": "e6b7c0dbe7c22d33e7e1599e024353c8b8d8667d6e492d381970201511a07086",
+  "n_leaves": 197,
+  "leaf_hash": "f976e3a446e5fde961eaa0b4254d0a65117b30aebf4bad3d952b88ed534963ea"
+ },
+ {
+  "index": 13,
+  "day": "2026-12-13",
+  "root": "983ab8a87e4d504814b998f676db13f717ac542ac886fc09eac01cac89a35a80",
+  "n_leaves": 197,
+  "leaf_hash": "0753c2a69209f0472eec7bb82fc4fa64b2cdf84ec80367c2c48026346f73dc13"
+ },
+ {
+  "index": 14,
+  "day": "2026-12-14",
+  "root": "6c2c1dda0a826dc87fc2abefd0e95cd12b19eb4e88ac3f81571b565c971806d2",
+  "n_leaves": 196,
+  "leaf_hash": "85b894b4cf2090cfaec6fcadf7ff95c244173977f15e4f02f5779da78c143b44"
+ }
+]

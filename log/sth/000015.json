@@ -1,0 +1,14 @@
+{
+ "protocol": "ENSL-EVIDENCE-v2",
+ "log": "RFC9162-SHA256 (hoja 0x00, nodo 0x01)",
+ "leaf_format": "ENSL-DAY-V1|{day}|{root}|{n}",
+ "tree_size": 15,
+ "root": "a548b09f9d138c00c96c17ce2f2ccd32e965cec081634dc3a4ba01ec05b11610",
+ "last_day": "2026-12-14",
+ "timestamp": "2026-12-15T11:22:56Z",
+ "signed_message": "ENSIGNLOG-STH-V2|15|a548b09f9d138c00c96c17ce2f2ccd32e965cec081634dc3a4ba01ec05b11610|2026-12-14|2026-12-15T11:22:56Z",
+ "signature_ed25519": "d7deaf39e640ee59ebacf2fef259dfc9b301db34f01495c58c4181d0ae8298f7ee82aea7509aa92518f888ceb539f3e988d9a96fc2f9c2d12c3fd41c6d264807",
+ "public_key_hex": "fafc77f4f04ce14bb3fb390a8b91a73730c61a3c6535a503d9b80c82512e615b",
+ "previous_tree_size": null,
+ "script": "ensignlog_registro.py@2.0.0"
+}
