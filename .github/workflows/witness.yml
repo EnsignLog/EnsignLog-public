@@ -8,6 +8,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+env:
+  OSSL_VERSION: openssl-3.5.10
+  OSSL_SHA256: 809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03
 jobs:
   witness:
     runs-on: ubuntu-24.04
@@ -19,4 +22,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet cryptography
-      - run: python witness/check.py .
+      - name: OpenSSL 3.5 LTS (post-quantum signatures)
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: ~/ossl35
+          key: ${{ env.OSSL_VERSION }}-${{ env.OSSL_SHA256 }}
+      - name: Build OpenSSL 3.5 (verified by SHA-256)
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSLO https://github.com/openssl/openssl/releases/download/$OSSL_VERSION/$OSSL_VERSION.tar.gz
+          echo "$OSSL_SHA256  $OSSL_VERSION.tar.gz" | sha256sum -c -
+          tar xzf $OSSL_VERSION.tar.gz && cd $OSSL_VERSION
+          ./Configure --prefix=$HOME/ossl35 --openssldir=$HOME/ossl35/ssl no-shared no-tests > /dev/null
+          make -j"$(nproc)" > /dev/null && make install_sw > /dev/null
+      - run: OPENSSL_BIN=$HOME/ossl35/bin/openssl python witness/check.py .

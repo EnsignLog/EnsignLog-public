@@ -5,7 +5,7 @@ client to check the Bitcoin anchor ("ots verify roots/<day>.root.ots").
 Usage: python verify.py   (inside the unzipped package folder)
 
 It reports each check separately, so you can see what has been proven and what still depends on EnsignLog."""
-import hashlib, json, sys
+import hashlib, json, os, sys
 from pathlib import Path
 
 def H(b): return hashlib.sha256(b).digest()
@@ -108,6 +108,7 @@ def main():
     res["MERKLE_INCLUSION"] = ("PASS" if all(mk) else "FAIL") + f" ({len(proofs)} file(s))" + (
         f"; PARTIAL: {len(uncovered)} official file(s) of days not yet sealed" if uncovered else "")
     # EnsignLog 2: registro continuo de solo adición
+    pqfp = None
     protocol = man.get("protocol", "ENSL-EVIDENCE-v1")
     log = base / "log"
     core_keys = ["EVIDENCE_COMPLETENESS", "SIGNATURE_VALIDITY", "PACKAGE_INTEGRITY", "ROOT_SIGNATURES", "MERKLE_INCLUSION"]
@@ -150,6 +151,58 @@ def main():
         pend = inc.get("not_yet_in_log", [])
         res["LOG_INCLUSION"] = ("PASS" if all(il) else "FAIL") + f" ({len(il)} day(s))" + (
             f"; PARTIAL: {len(pend)} day(s) not yet in the log" if pend else "")
+        # EnsignLog 2.2: firmas poscuánticas de las cabezas
+        kj = log / "keys" / "keys.json"
+        if kj.exists():
+            import shutil, subprocess, tempfile
+            kd = json.loads(kj.read_text(encoding="utf-8"))
+            pqmap = {"ML-DSA-65": ("mldsa65", "signature_ml_dsa_65"), "SLH-DSA-SHA2-192s": ("slhdsa192s", "signature_slh_dsa_sha2_192s")}
+            ob = None
+            for cand in (os.environ.get("ENSIGNLOG_OPENSSL"), "/opt/openssl-3.5/bin/openssl", shutil.which("openssl")):
+                if cand and os.path.exists(cand):
+                    try:
+                        lst = subprocess.run([cand, "list", "-signature-algorithms"], capture_output=True, text=True, timeout=30).stdout
+                    except Exception:
+                        continue
+                    if "ML-DSA-65" in lst and "SLH-DSA-SHA2-192s" in lst:
+                        ob = cand; break
+            fps_ok = True
+            for alg, (stem, _) in pqmap.items():
+                pem = log / "keys" / f"{stem}.pub.pem"
+                if ob and pem.exists():
+                    der = subprocess.run([ob, "pkey", "-pubin", "-in", str(pem), "-outform", "DER"], capture_output=True).stdout
+                    fps_ok = fps_ok and hashlib.sha256(der).hexdigest() == kd["keys"][alg]["fingerprint_sha256"]
+            required = [d for d in heads if d["tree_size"] > kd["pq_required_after_tree_size"]]
+            missing = [d["tree_size"] for d in required if not all(f in d for _, f in pqmap.values())]
+            pql = []
+            if ob:
+                with tempfile.TemporaryDirectory() as td:
+                    for d in required:
+                        for alg, (stem, field) in pqmap.items():
+                            if field not in d:
+                                continue
+                            m = os.path.join(td, "m"); sg = os.path.join(td, "s")
+                            open(m, "wb").write(d["signed_message"].encode()); open(sg, "wb").write(bytes.fromhex(d[field]))
+                            r = subprocess.run([ob, "pkeyutl", "-verify", "-pubin", "-inkey", str(log / "keys" / f"{stem}.pub.pem"),
+                                                "-rawin", "-in", m, "-sigfile", sg], capture_output=True)
+                            pql.append(line(r.returncode == 0 and d.get("pq_public_keys", {}).get(alg) == kd["keys"][alg]["fingerprint_sha256"],
+                                            f"{alg} signature of log head {d['tree_size']}"))
+                core_keys += ["PQ_SIGNATURES"]
+                res["PQ_SIGNATURES"] = ("PASS" if all(pql) and fps_ok and not missing else "FAIL") + \
+                    f" ({len(required)} head(s) x ML-DSA-65 + SLH-DSA-SHA2-192s" + (f"; missing on heads {missing}" if missing else "") + ")"
+            elif missing:
+                core_keys += ["PQ_SIGNATURES"]
+                res["PQ_SIGNATURES"] = f"FAIL (post-quantum signatures missing on heads {missing})"
+            else:
+                res["PQ_SIGNATURES"] = (f"NOT CHECKED HERE ({len(required)} head(s) carry ML-DSA-65 + SLH-DSA-SHA2-192s; "
+                                        "needs OpenSSL >= 3.5: set ENSIGNLOG_OPENSSL to its openssl binary)")
+            pqfp = "; ".join(f"{a} {kd['keys'][a]['fingerprint_sha256'][:16]}..." for a in pqmap)
+        elif any("signature_ml_dsa_65" in d or "signature_slh_dsa_sha2_192s" in d for d in heads):
+            core_keys += ["PQ_SIGNATURES"]
+            res["PQ_SIGNATURES"] = "FAIL (heads carry post-quantum signatures but log/keys/keys.json is missing)"
+        else:
+            res["PQ_SIGNATURES"] = "NOT PRESENT (all log heads in this package predate EnsignLog 2.2)"
+            pqfp = None
     elif protocol != "ENSL-EVIDENCE-v1":
         core_keys += ["LOG_CONSISTENCY"]
         res["LOG_CONSISTENCY"] = "FAIL (this " + protocol + " package has no log/ folder)"
@@ -166,6 +219,8 @@ def main():
     for k, v in res.items():
         print(f"{k:<22} {v}")
     print(f"\nSigner key fingerprint (SHA-256 of the public key): {fp}")
+    if pqfp:
+        print(f"Post-quantum key fingerprints (SHA-256 of the DER public key): {pqfp}")
     core = all(res[k].startswith("PASS") for k in core_keys)
     print("\nRESULT:", "VERIFIED" if core else "NOT VERIFIED",
           "(integrity, signatures, Merkle inclusion" + (" and the append-only log" if "LOG_INCLUSION" in core_keys else "")

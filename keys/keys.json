@@ -1,0 +1,26 @@
+{
+ "pq_required_from": "2026-12-15T15:04:33Z",
+ "pq_required_after_tree_size": 15,
+ "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+ "note": "Log heads with tree_size > 15 carry Ed25519 + ML-DSA-65 + SLH-DSA-SHA2-192s; earlier heads Ed25519 only.",
+ "keys": {
+  "Ed25519": {
+   "algorithm": "Ed25519",
+   "public_key_hex": "fafc77f4f04ce14bb3fb390a8b91a73730c61a3c6535a503d9b80c82512e615b",
+   "valid_from": "2026-11-30",
+   "used_for": "sellos diarios y cabezas del registro"
+  },
+  "ML-DSA-65": {
+   "algorithm": "ML-DSA-65",
+   "public_key_file": "mldsa65.pub.pem",
+   "fingerprint_sha256": "24142eff32193425920c7522a5fa074b26b67f9a675cde4985ab247017cfcc92",
+   "used_for": "cabezas del registro"
+  },
+  "SLH-DSA-SHA2-192s": {
+   "algorithm": "SLH-DSA-SHA2-192s",
+   "public_key_file": "slhdsa192s.pub.pem",
+   "fingerprint_sha256": "9c2618bb5361eb2556f6f334a783c2166f7b13f7d11d53b2a2670da00e8052e0",
+   "used_for": "cabezas del registro"
+  }
+ }
+}

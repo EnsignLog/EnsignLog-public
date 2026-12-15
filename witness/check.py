@@ -5,12 +5,14 @@ Comprueba, solo con lo publicado en este repositorio y su historial de git:
   1. Cada cabeza firmada del registro (log/sth/*.json) tiene firma Ed25519 válida con la clave publicada.
   2. Entre cada dos cabezas consecutivas hay una prueba de consistencia RFC 9162 que verifica.
   3. log/entries.json reconstruye exactamente la última cabeza, y cada día coincide con su raíz diaria firmada.
+  3b. EnsignLog 2.2: las cabezas con tree_size > pq_required_after_tree_size (keys/keys.json) llevan firmas
+     ML-DSA-65 y SLH-DSA-SHA2-192s válidas (OpenSSL 3.5, en OPENSSL_BIN) y las claves públicas tienen la huella publicada.
   4. Solo adición: en el historial de git desde que existe el registro (EnsignLog 2), ningún fichero de log/ ni de roots/ se ha modificado ni borrado
      después de publicarse (salvo los anclajes .ots y anchors.json, que se completan con el tiempo, y log/entries.json, que crece; su
      contenido anterior queda garantizado por las pruebas de consistencia).
 Si algo falla, el job falla y GitHub avisa al propietario.
 """
-import hashlib, json, subprocess, sys
+import hashlib, json, os, subprocess, sys, tempfile
 from pathlib import Path
 
 def H(b): return hashlib.sha256(b).digest()
@@ -70,6 +72,30 @@ def main():
         ok = cf.exists() and verify_consistency(x["tree_size"], y["tree_size"], bytes.fromhex(x["root"]), bytes.fromhex(y["root"]),
                                                 [bytes.fromhex(h) for h in json.loads(cf.read_text())["path"]])
         check(ok, f"head {x['tree_size']} is contained, unchanged, in head {y['tree_size']}")
+    kj = repo / "keys/keys.json"
+    if kj.exists():
+        kd = json.loads(kj.read_text())
+        ob = os.environ.get("OPENSSL_BIN", "openssl")
+        pqmap = {"ML-DSA-65": ("mldsa65", "signature_ml_dsa_65"), "SLH-DSA-SHA2-192s": ("slhdsa192s", "signature_slh_dsa_sha2_192s")}
+        for alg, (stem, _) in pqmap.items():
+            der = subprocess.run([ob, "pkey", "-pubin", "-in", str(repo / "keys" / f"{stem}.pub.pem"), "-outform", "DER"],
+                                 capture_output=True).stdout
+            check(bool(der) and hashlib.sha256(der).hexdigest() == kd["keys"][alg]["fingerprint_sha256"],
+                  f"{alg} public key matches its published fingerprint")
+        req = [d for d in heads if d["tree_size"] > kd["pq_required_after_tree_size"]]
+        with tempfile.TemporaryDirectory() as td:
+            for d in req:
+                for alg, (stem, field) in pqmap.items():
+                    ok = field in d and d.get("pq_public_keys", {}).get(alg) == kd["keys"][alg]["fingerprint_sha256"]
+                    if ok:
+                        m, sg = os.path.join(td, "m"), os.path.join(td, "s")
+                        open(m, "wb").write(d["signed_message"].encode()); open(sg, "wb").write(bytes.fromhex(d[field]))
+                        ok = subprocess.run([ob, "pkeyutl", "-verify", "-pubin", "-inkey", str(repo / "keys" / f"{stem}.pub.pem"),
+                                             "-rawin", "-in", m, "-sigfile", sg], capture_output=True).returncode == 0
+                    check(ok, f"head {d['tree_size']}: {alg} signature")
+        print(f"      post-quantum signatures required on heads > {kd['pq_required_after_tree_size']}: {len(req)} head(s) checked")
+    elif any("signature_ml_dsa_65" in d for d in heads):
+        check(False, "heads carry post-quantum signatures but keys/keys.json is missing")
     if heads:
         entries = json.loads((repo / "log/entries.json").read_text())
         lv = []
@@ -93,7 +119,7 @@ def main():
     g = lambda *a: subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True, check=True).stdout
     base = g("log", "--diff-filter=A", "--format=%H", "--", "log/entries.json").split()
     base = base[-1] if base else None              # primer commit de EnsignLog 2 (el historial anterior es de EnsignLog 1)
-    out = g("log", "--format=%h", "--name-status", "--diff-filter=MDR", f"{base}..HEAD", "--", "log", "roots") if base else ""
+    out = g("log", "--format=%h", "--name-status", "--diff-filter=MDR", f"{base}..HEAD", "--", "log", "roots", "keys") if base else ""
     changed, commit = [], ""
     for ln in out.splitlines():
         if ln and "\t" not in ln:
