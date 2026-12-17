@@ -110,5 +110,12 @@
   "root": "517abfa552591652abd735b4b3819088ee1e95e85c3fc7e11c52befb8fe02144",
   "n_leaves": 196,
   "leaf_hash": "bfd25fd1b3925e935d3026cc386e7baf520b4949dc61ab46f8376ad58a124c2c"
+ },
+ {
+  "index": 16,
+  "day": "2026-12-16",
+  "root": "31b964d4077d2bed8cf83ba16a62d86f6762808f554bfea5bf44cfc061bfac79",
+  "n_leaves": 205,
+  "leaf_hash": "e9a0bb35b48d4b244f2891fa4e58c2f8b26caca64ad048e81879b71ad10f1103"
  }
 ]
