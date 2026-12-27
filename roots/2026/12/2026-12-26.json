@@ -1,0 +1,7 @@
+{
+ "day_utc": "2026-12-26",
+ "root": "d35c01eded08fcbc157f6bdf29a614328407ec7cb49b2fae63e27b967b48975b",
+ "signed_message": "ENSIGNLOG-MERKLE-V1|2026-12-26|d35c01eded08fcbc157f6bdf29a614328407ec7cb49b2fae63e27b967b48975b",
+ "signature_ed25519": "dce2f3b406fe77b059c8ff77a4859bd082df98fc9b6f0a4a5830c9bbba01d185d595f0f9cb94c3ca5a001a0608201312216028d82906fd4db40277fc4fc8ef01",
+ "public_key_hex": "fafc77f4f04ce14bb3fb390a8b91a73730c61a3c6535a503d9b80c82512e615b"
+}
