@@ -143,5 +143,10 @@
   "sealed": true,
   "bitcoin_anchored": true,
   "bitcoin_block": 982091
+ },
+ "2026-12-29": {
+  "sealed": true,
+  "bitcoin_anchored": false,
+  "bitcoin_block": null
  }
 }
