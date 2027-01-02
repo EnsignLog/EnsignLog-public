@@ -222,5 +222,12 @@
   "root": "9732440c0c79c2e3957a1833073c416e3acc18083db2cc0e1f0caf906d96350e",
   "n_leaves": 200,
   "leaf_hash": "ad59cd98cbf3085adf9bccea4eaea8c389b60404651cef3ed3dc91d9563f918a"
+ },
+ {
+  "index": 32,
+  "day": "2027-01-01",
+  "root": "aa0c7a1bf76ad29f95a66377d2ae8c8fa090ed6619122f5c018007962e295a8b",
+  "n_leaves": 200,
+  "leaf_hash": "91ab435a1cc9614a01c562e5650ad105114c9cfcac2f3303c1e9c382223bbddf"
  }
 ]
